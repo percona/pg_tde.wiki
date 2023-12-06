@@ -1,1 +1,1 @@
-Welcome to the postgres-tde-ext wiki!
+[Make builds for developers](https://github.com/Percona-Lab/postgres-tde-ext/wiki/Make-builds-for-developers)

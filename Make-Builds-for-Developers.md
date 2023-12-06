@@ -23,6 +23,8 @@ REQUIRE_LIB(libcurl, curl, curl_easy_setopt, curl/curl.h)
 ```
 The resulting configure will try to define OS and find the respective include and lib paths for the lib. Then check for `<include_file.h>` and try to link the lib and check `<testfn>`. If successful it will extend `PG_CPPFLAGS` and `SHLIB_LINK` with proper include (`-I`) and lib (`-L`, `-l`) flags respectively in the generated `Makefile`.
 
+`REQUIRE_LIB` also adds flags `--with-<name>=<path>` (e.g. `--with-jsonc=<path>`) to `configure` were user can set a non-standard path to the lib installed. Includes and libs will be located by the provided option in that case (`-I<path>/include`, `-L<path>/lib`).
+
 ***
 
 See the autoconf documentation here https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.71/html_node/index.html
